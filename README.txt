@@ -1,22 +1,14 @@
-GOODFELLAS ORDER MANAGER — PWA PACKAGE (FOUNDATION)
+GoodFellas Order Manager – Upgrade Build
 
-Isi pakej:
-- index.html: aplikasi berasaskan prototaip v3.2 yang telah diluluskan
-- manifest.webmanifest: metadata pemasangan PWA
-- sw.js: cache/offline shell selepas lawatan pertama
-- icon-192.png dan icon-512.png: ikon menggunakan logo rasmi yang dibekalkan
+This package is a progressive web app (PWA) for GitHub Pages.
 
-PENTING:
-1. PWA install dan service worker memerlukan HTTPS (atau localhost). Membuka index.html terus dari Downloads tidak mengaktifkan pemasangan PWA.
-2. Hos pakej ini pada hosting HTTPS. GitHub Pages ialah satu pilihan percuma.
-3. Data v3.2 yang disimpan dalam localStorage browser tidak berpindah automatik ke domain/hosting baharu. Export backup dari versi lama dan import dalam versi baharu selepas dipasang.
-4. Offline shell hanya membolehkan aplikasi dibuka selepas cache pertama. Ia bukan cloud sync.
-5. Notifikasi berjadual sehari sebelum delivery belum diaktifkan dalam pakej ini. Notifikasi yang boleh sampai ketika browser/app ditutup memerlukan mekanisme push/backend atau aplikasi Android native dengan penjadualan yang sesuai. Jangan bergantung pada prototaip ini sebagai alarm delivery lagi.
-6. Uji import backup sebelum menggunakan aplikasi ini untuk operasi harian.
+Included upgrades: dashboard drill-down cards, completed-sales payment-method chart, order date-priority glow borders, payment confirmation (Cash / Online Banking) with a short cash-register sound, a dedicated completed-orders filter, animated branded intro, Self Pickup, Custom Mini Pack (exactly 2 pieces per pack), and chronological order sorting.
 
-Langkah ujian asas:
-- Hos semua fail di bawah satu folder pada HTTPS.
-- Buka index.html menggunakan Chrome Android.
-- Pilih menu Chrome > Add to Home screen / Install app.
-- Buka aplikasi dari ikon Home Screen.
-- Import backup JSON v3.2.
+IMPORTANT DATA NOTE
+- Orders remain stored locally in the browser on the same phone and website origin.
+- Before replacing the live files, export a fresh JSON backup from Settings and keep it private. Never upload customer backup JSON to a public GitHub repository.
+- Keep the same GitHub Pages URL/repository so existing browser storage remains on the same origin.
+- The service worker cache version has been increased to force the updated app assets to load.
+- This app does not provide cloud sync or guaranteed background push notifications.
+
+Upload the contents of this folder to the existing repository root only after testing the package.
